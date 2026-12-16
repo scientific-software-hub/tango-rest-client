@@ -31,7 +31,7 @@
   "homepage": "https://github.com/waltz-controls/tango-rest-client#readme",
   "devDependencies": {
     "@rollup/plugin-commonjs": "^11.0.1",
-    "@rollup/plugin-multi-entry": "^3.0.0",
+    "@rollup/plugin-multi-entry": "^7.2.0",
     "@rollup/plugin-node-resolve": "^7.0.0",
     "rollup": "^1.29.0"
   },
